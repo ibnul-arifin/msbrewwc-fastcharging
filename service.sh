@@ -1,5 +1,4 @@
 #!/system/bin/sh
-# msbreewc fastcharging service untuk KernelSU (Infinix X6882 / MT6789)
 
 . "$(dirname "$0")/config.sh"
 
